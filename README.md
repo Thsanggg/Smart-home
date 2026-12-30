@@ -5,6 +5,7 @@ nhiệt độ, độ ẩm và dự đoán 3 giờ tới bằng Random Forest.
 Sinh viên: Nguyễn Đặng Thanh Sang - 24119184 (HCMUTE)
 
 ## Cài đặt và chạy
+**File chạy chính: `main.py`** (cần có mạng để tải dữ liệu)
 ```
 pip install pyqt5 pyqtgraph requests scikit-learn numpy
 python main.py
