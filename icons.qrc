@@ -1,0 +1,14 @@
+<RCC>
+ <qresource prefix="icons">
+  <file alias="pur_on.png">icons/pur_on.png</file>
+  <file alias="pur_off.png">icons/pur_off.png</file>
+  <file alias="ac_on.png">icons/ac_on.png</file>
+  <file alias="ac_off.png">icons/ac_off.png</file>
+  <file alias="vac_on.png">icons/vac_on.png</file>
+  <file alias="vac_off.png">icons/vac_off.png</file>
+  <file alias="sang.png">icons/sang.png</file>
+  <file alias="chieu.png">icons/chieu.png</file>
+  <file alias="toi.png">icons/toi.png</file>
+  <file alias="logo.png">icons/logo.png</file>
+ </qresource>
+</RCC>
